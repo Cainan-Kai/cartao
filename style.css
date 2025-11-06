@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.caixa{
+    background-color: deepskyblue;
+    width: 500px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+    margin-top: 145px;
+}
+
+img{
+    width: 450px;
+    right: 550px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+p{
+    font-size: 40px;
+    color: aqua;
+
+}
+
+button{
+    border-radius: 20px;
+     width: 150px;
+    height: 50px;
+    border: none;
+    font-size: 15px;
+     margin-top: 20px;
+}
+
+}
